@@ -1,6 +1,6 @@
 ## Welcome to my Profile!
 - Research interests: NWP improvement and sensitivity, Deep convection microphysics, Severe weather
-- Personal interests: art, photography, FPS games, music, earthquakes
+- Personal interests: Cycling, Music, Seismology, Photography
 - Computer languages: Python, Matlab, Fortran, Zig (Learning)
 - Human languages: English (native), Japanese (advanced)
 ### Contributions
